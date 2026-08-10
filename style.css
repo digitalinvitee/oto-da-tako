@@ -3630,3 +3630,34 @@ a{
     Georgia,
     serif;
 }
+/* =========================================================
+   FINAL TYPOGRAPHY FIX — MOBILE + DESKTOP
+========================================================= */
+
+.lace-names,
+.lace-names span{
+  font-family:
+    "GL Kupiura",
+    "Noto Serif Georgian",
+    Georgia,
+    serif !important;
+
+  font-size:20px !important;
+  line-height:1.15;
+  font-weight:500 !important;
+  letter-spacing:.2px;
+}
+
+
+/* ALL MAIN HEADINGS — SAME FONT */
+
+.details-title,
+.details-paper-header h2,
+.rsvp-card-copy h3,
+.rsvp-paper-header h2{
+  font-family:
+    "GL Kupiura",
+    "Noto Serif Georgian",
+    Georgia,
+    serif !important;
+}
