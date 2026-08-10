@@ -475,16 +475,19 @@ a{
   position:absolute;
   z-index:12;
 
-  top:430px;
-  left:14px;
+  top:640px;
+  left:46%;
 
-  width:175px;
-  height:104px;
+  width:310px;
+  height:165px;
+
+  transform:translateX(-50%);
 
   cursor:pointer;
 
   transition:
-    filter .35s var(--ease-soft);
+    filter .35s var(--ease-soft),
+    transform .35s var(--ease-soft);
 }
 
 .details-wrap img{
@@ -512,18 +515,15 @@ a{
   align-items:center;
   justify-content:center;
 
-  padding:2px 18px 0;
+  padding:0 24px;
 
   text-align:center;
-
-  transform:rotate(-3deg);
-
+  transform:none;
   pointer-events:none;
 }
 
 .details-title{
   display:block;
-
   margin:0;
 
   color:#283322;
@@ -533,44 +533,30 @@ a{
     Georgia,
     serif;
 
-  font-size:24px;
-  line-height:1;
-
-  font-weight:500;
+  font-size:20px;
+  line-height:1.15;
+  font-weight:600;
   font-style:normal;
-
-  letter-spacing:-.35px;
-
+  letter-spacing:-.2px;
   white-space:nowrap;
 }
 
 .details-hint{
   display:block;
-
-  margin-top:8px;
+  margin-top:10px;
 
   color:#f4f0e6;
 
-  font-size:9px;
-  line-height:1.3;
-
+  font-size:8.5px;
+  line-height:1.2;
   font-weight:600;
-
-  letter-spacing:.3px;
-
+  letter-spacing:.2px;
   text-align:center;
-
   opacity:.95;
 }
 
 .details-hint::after{
-  content:" ↓";
-
-  display:inline-block;
-
-  margin-left:2px;
-
-  font-size:7px;
+  content:none;
 }
 
 .details-wrap:hover{
@@ -626,12 +612,11 @@ a{
 /* =========================================================
    LACE TYPOGRAPHY
 ========================================================= */
-
 .lace-copy{
   position:absolute;
   z-index:2;
 
-  top:50%;
+  top:45%; /* იყო 50% */
   left:50%;
 
   width:64%;
@@ -759,10 +744,9 @@ a{
 
 .flower-bridge{
   position:absolute;
-
   z-index:14;
 
-  top:625px;
+  top:740px;
   right:88px;
 
   width:118px;
@@ -770,16 +754,11 @@ a{
 
   object-fit:contain;
 
-  transform:
-    rotate(-2.5deg);
-
-  transform-origin:
-    center top;
+  transform:rotate(-2.5deg);
+  transform-origin:center top;
 
   filter:
-    drop-shadow(
-      0 8px 12px rgba(44,53,36,.11)
-    );
+    drop-shadow(0 8px 12px rgba(44,53,36,.11));
 }
 
 
@@ -791,7 +770,7 @@ a{
   position:absolute;
   z-index:8;
 
-  top:735px;
+  top:825px;
   left:0;
 
   width:100%;
@@ -1096,7 +1075,7 @@ a{
 
   color:#35412f;
 
-  font-size:9px;
+  font-size:0;
   line-height:1;
 
   font-weight:500;
@@ -1104,6 +1083,17 @@ a{
   letter-spacing:.7px;
 
   opacity:.9;
+}
+
+.rsvp-card-copy small::after{
+  content:"შეავსეთ ანკეტა";
+
+  font-size:9px;
+  line-height:1;
+
+  font-weight:500;
+
+  letter-spacing:.7px;
 }
 
 
@@ -1227,109 +1217,6 @@ a{
     1.15s
     forwards;
 }
-
-/* =========================================================
-   POLAROID PHOTOS
-========================================================= */
-
-.polaroid{
-  position:absolute;
-
-  overflow:visible;
-}
-
-
-/* REAL PHOTO */
-
-.polaroid-photo{
-  position:absolute;
-
-  z-index:1;
-
-  object-fit:cover;
-
-  display:block;
-}
-
-
-/* PNG POLAROID FRAME */
-
-.polaroid-frame{
-  position:relative;
-
-  z-index:2;
-
-  display:block;
-
-  width:100%;
-  height:auto;
-
-  pointer-events:none;
-}
-
-
-/* =========================================================
-   BIG POLAROID PHOTO
-========================================================= */
-
-.big-polaroid .polaroid-photo{
-
-  /* აქ ვაკონტროლებთ ფოტოს ადგილს ჩარჩოში */
-
-  top:8%;
-  left:8%;
-
-  width:84%;
-  height:72%;
-
-  object-fit:cover;
-}
-
-
-/* =========================================================
-   SMALL POLAROID PHOTO
-========================================================= */
-
-.small-polaroid .polaroid-photo{
-
-  top:8%;
-  left:8%;
-
-  width:84%;
-  height:69%;
-
-  object-fit:cover;
-}
-
-
-/* =========================================================
-   CAPTION
-========================================================= */
-
-.small-polaroid figcaption{
-  position:absolute;
-
-  z-index:3;
-
-  left:50%;
-  bottom:8%;
-
-  transform:translateX(-50%);
-
-  width:80%;
-
-  color:#3c4436;
-
-  text-align:center;
-
-  font-size:8px;
-  line-height:1.25;
-
-  letter-spacing:.5px;
-
-  pointer-events:none;
-}
-
 
 /* Big Polaroid */
 
@@ -1463,7 +1350,7 @@ a{
     opacity:0;
 
     transform:
-      translate(-24px,18px)
+      translate(-50%,18px)
       scale(.96);
   }
 
@@ -1472,7 +1359,7 @@ a{
     opacity:1;
 
     transform:
-      translate(0,0)
+      translate(-50%,0)
       scale(1);
   }
 }
@@ -1819,17 +1706,42 @@ a{
 
 
 /* =========================================================
-   TYPOGRAPHY REFINEMENT — SMALL SCREENS
+   MAIN COLLAGE — MOBILE COMPOSITION
 ========================================================= */
+
+@media (max-width:430px){
+
+  .details-wrap{
+    left:50%;
+    width:min(310px,88vw);
+    height:165px;
+    transform:translateX(-50%);
+  }
+
+  .music-control{
+    top:438px;
+    left:8px;
+    width:122px;
+    height:122px;
+  }
+
+  .flower-bridge{
+    top:740px;
+  }
+
+  .photo-cluster{
+    top:825px;
+  }
+}
 
 @media (max-width:390px){
 
   .details-title{
-    font-size:23px;
+    font-size:19px;
   }
 
   .details-hint{
-    font-size:6.3px;
+    font-size:8px;
   }
 
   .lace-intro{
@@ -1846,6 +1758,23 @@ a{
 
   .lace-date{
     font-size:9px;
+  }
+}
+
+@media (max-width:350px){
+
+  .details-wrap{
+    width:90vw;
+  }
+
+  .details-title{
+    font-size:18px;
+  }
+
+  .music-control{
+    left:4px;
+    width:112px;
+    height:112px;
   }
 }
 
@@ -1880,29 +1809,23 @@ a{
   position:absolute;
   z-index:18;
 
-  /* Wax seal-ის ქვემოთ,
-     Polaroid-სა და RSVP-ს შორის */
-  top:1015px;
-  right:38px;
+  top:430px;
+  left:32px;
+  right:auto;
 
-  width:120px;
-  height:120px;
+  width:140px;
+  height:140px;
 
   padding:0;
   border:0;
   background:transparent;
-
   cursor:pointer;
-
   opacity:0;
 
-  /* რხევა ქვედა ნაწილიდან */
-  transform-origin:50% 85%;
+  transform-origin:50% 88%;
 
   filter:
-    drop-shadow(
-      0 8px 12px rgba(38,45,29,.14)
-    );
+    drop-shadow(0 8px 12px rgba(38,45,29,.14));
 
   transition:
     transform .4s var(--ease-soft),
@@ -2121,10 +2044,6 @@ a{
   cursor:pointer;
 }
 
-.details-wrap{
-  transition:
-    filter .35s var(--ease-soft);
-}
 
 .rsvp-cluster{
   transition:
@@ -2618,51 +2537,186 @@ a{
 
 
 /* =========================================================
-   MOBILE
+   DETAILS MODAL — MOBILE
 ========================================================= */
 
-@media (max-width:390px){
+@media (max-width:430px){
+
+  #detailsModal{
+    align-items:start;
+
+    padding:
+      max(8px, env(safe-area-inset-top))
+      8px
+      max(18px, env(safe-area-inset-bottom));
+
+    overflow-y:auto;
+    -webkit-overflow-scrolling:touch;
+  }
+
 
   .details-paper-modal{
-    width:min(97vw, 420px);
+    width:min(96vw,400px);
+
+    margin:
+      max(8px, env(safe-area-inset-top))
+      auto
+      max(26px, env(safe-area-inset-bottom));
   }
 
 
   .details-paper-content{
-    top:15%;
-    left:12%;
-    right:12%;
-    bottom:7%;
+    top:14.2%;
+    right:11.5%;
+    bottom:5.3%;
+    left:11.5%;
+
+    padding:
+      6px 2px 28px;
+
+    overflow-y:auto;
+    overscroll-behavior:contain;
+    -webkit-overflow-scrolling:touch;
   }
 
 
   .details-paper-header{
-    margin-bottom:18px;
+    margin-bottom:14px;
   }
 
 
   .details-paper-header h2{
     font-size:21px;
+    line-height:1.16;
+
+    white-space:nowrap;
+  }
+
+
+  .details-date{
+    margin-top:8px;
+
+    font-size:11.5px;
+  }
+
+
+  .details-paper-header .details-hint{
+    margin-top:10px;
+
+    font-size:7.8px;
+    line-height:1.4;
   }
 
 
   .details-timeline{
-    gap:5px;
+    gap:2px;
 
-    margin-top:14px;
+    margin-top:10px;
   }
 
 
   .details-event{
     grid-template-columns:
-      43px 1fr;
+      48px 1fr;
 
-    gap:10px;
+    gap:9px;
 
-    min-height:52px;
+    min-height:54px;
 
     padding:
-      7px 5px;
+      7px 4px;
+  }
+
+
+  .details-event time{
+    font-size:13px;
+  }
+
+
+  .details-event-copy{
+    gap:3px;
+  }
+
+
+  .details-event-copy strong{
+    font-size:10px;
+    line-height:1.3;
+  }
+
+
+  .details-event-copy span{
+    font-size:7.7px;
+    line-height:1.4;
+  }
+
+
+  .details-main-location{
+    margin-top:10px;
+
+    padding:
+      10px 7px;
+  }
+
+
+  .details-main-location small{
+    margin-bottom:4px;
+
+    font-size:6px;
+  }
+
+
+  .details-main-location strong{
+    font-size:10px;
+  }
+
+
+  .details-main-location span{
+    margin-top:4px;
+
+    font-size:7px;
+  }
+
+
+  .details-main-location em{
+    margin-top:7px;
+
+    font-size:6.5px;
+  }
+
+
+  .details-close{
+    top:6.2%;
+    right:5.5%;
+  }
+}
+
+
+@media (max-width:350px){
+
+  .details-paper-modal{
+    width:98vw;
+  }
+
+
+  .details-paper-content{
+    top:13.8%;
+    right:10.5%;
+    left:10.5%;
+  }
+
+
+  .details-paper-header h2{
+    font-size:19px;
+  }
+
+
+  .details-event{
+    grid-template-columns:
+      44px 1fr;
+
+    gap:8px;
+
+    min-height:51px;
   }
 
 
@@ -2672,20 +2726,12 @@ a{
 
 
   .details-event-copy strong{
-    font-size:8.5px;
+    font-size:9.3px;
   }
 
 
   .details-event-copy span{
-    font-size:7px;
-  }
-
-
-  .details-main-location{
-    margin-top:14px;
-
-    padding:
-      12px 8px;
+    font-size:7.2px;
   }
 }
 
@@ -3419,12 +3465,13 @@ a{
 
 
   .rsvp-paper-header h2{
-    font-size:22px;
+    font-size:23px;
   }
 
 
   .rsvp-intro{
-    font-size:8.5px;
+    font-size:10px;
+    line-height:1.5;
   }
 
 
@@ -3435,12 +3482,18 @@ a{
 
   .rsvp-paper-form input[type="text"],
   .rsvp-paper-form textarea{
-    font-size:8.5px;
+    font-size:10px;
+  }
+
+
+  .rsvp-field label,
+  .rsvp-attendance legend{
+    font-size:10px;
   }
 
 
   .rsvp-option{
-    font-size:8px;
+    font-size:9.2px;
   }
 
 
@@ -3487,5 +3540,44 @@ a{
   #rsvpModal.is-open .rsvp-submit,
   #rsvpModal.is-open .rsvp-paper-footer{
     animation:none !important;
+  }
+}
+.opening-hint{
+  position:absolute;
+
+  left:50%;
+  bottom:12%;
+
+  transform:translateX(-50%);
+
+  width:100%;
+
+  margin:0;
+
+  color:#f3efe5;
+
+  text-align:center;
+
+  font-size:11px;
+  line-height:1.4;
+  font-weight:500;
+
+  letter-spacing:.35px;
+
+  opacity:.9;
+
+  pointer-events:none;
+
+  animation:openingHintPulse 2.4s ease-in-out infinite;
+}
+
+@keyframes openingHintPulse{
+  0%,
+  100%{
+    opacity:.65;
+  }
+
+  50%{
+    opacity:1;
   }
 }
