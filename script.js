@@ -16,6 +16,9 @@ const rsvpModal = document.getElementById('rsvpModal');
 const rsvpForm = document.getElementById('rsvpForm');
 const rsvpStatus = document.getElementById('rsvpStatus');
 
+const RSVP_ENDPOINT =
+  'https://script.google.com/macros/s/AKfycbyu0HCgYpK5ah0xRohuVA0S_waYbS12_Y_gxJeKFpF1HUZaxbBnBo4Dnhw3tY5P2tR3FA/exec';
+
 let isTransitioning = false;
 
 
@@ -59,7 +62,6 @@ async function openInvite() {
 
   isTransitioning = true;
 
-
   /* START MUSIC */
 
   if (weddingMusic) {
@@ -80,7 +82,6 @@ async function openInvite() {
     }
   }
 
-
   /* SHOW INVITATION */
 
   opening?.classList.add(
@@ -98,13 +99,11 @@ async function openInvite() {
 
   unlockBody();
 
-
   window.scrollTo({
     top: 0,
     left: 0,
     behavior: 'instant'
   });
-
 
   setTimeout(() => {
 
@@ -127,9 +126,7 @@ function closeInvite() {
 
   isTransitioning = true;
 
-
   closeAllModals();
-
 
   /* STOP MUSIC */
 
@@ -148,7 +145,6 @@ function closeInvite() {
 
   setMusicButtonState(false);
 
-
   /* RETURN TO ENVELOPE */
 
   if (opening) {
@@ -166,13 +162,11 @@ function closeInvite() {
 
   lockBody();
 
-
   window.scrollTo({
     top: 0,
     left: 0,
     behavior: 'instant'
   });
-
 
   requestAnimationFrame(() => {
 
@@ -186,7 +180,6 @@ function closeInvite() {
 
   });
 
-
   setTimeout(() => {
     isTransitioning = false;
   }, 850);
@@ -199,7 +192,6 @@ function closeInvite() {
 
 async function toggleMusic() {
   if (!weddingMusic) return;
-
 
   if (weddingMusic.paused) {
 
@@ -221,7 +213,6 @@ async function toggleMusic() {
     return;
   }
 
-
   weddingMusic.pause();
 
   setMusicButtonState(false);
@@ -235,7 +226,6 @@ async function toggleMusic() {
 function openModal(modal) {
   if (!modal) return;
 
-
   modal.classList.add(
     'is-open'
   );
@@ -245,15 +235,12 @@ function openModal(modal) {
     'false'
   );
 
-
   lockBody();
-
 
   const closeButton =
     modal.querySelector(
       '.modal-close'
     );
-
 
   setTimeout(() => {
     closeButton?.focus();
@@ -268,7 +255,6 @@ function openModal(modal) {
 function closeModal(modal) {
   if (!modal) return;
 
-
   modal.classList.remove(
     'is-open'
   );
@@ -277,7 +263,6 @@ function closeModal(modal) {
     'aria-hidden',
     'true'
   );
-
 
   if (
     invitation?.classList.contains(
@@ -298,7 +283,6 @@ function closeAllModals() {
     document.querySelectorAll(
       '.modal-overlay.is-open'
     );
-
 
   openModals.forEach((modal) => {
 
@@ -402,12 +386,10 @@ document
 
         if (!modalId) return;
 
-
         const modal =
           document.getElementById(
             modalId
           );
-
 
         closeModal(
           modal
@@ -469,21 +451,24 @@ document
 
 
 /* =========================================================
-   RSVP FORM
+   RSVP FORM — GOOGLE SHEETS
 ========================================================= */
 
 rsvpForm?.addEventListener(
   'submit',
-  (event) => {
+  async (event) => {
 
     event.preventDefault();
 
+    const submitButton =
+      rsvpForm.querySelector(
+        '.rsvp-submit'
+      );
 
     const formData =
       new FormData(
         rsvpForm
       );
-
 
     const name =
       formData
@@ -491,17 +476,17 @@ rsvpForm?.addEventListener(
         ?.toString()
         .trim();
 
-
     const attendance =
       formData
-        .get('attendance');
-
+        .get('attendance')
+        ?.toString()
+        .trim();
 
     const comment =
       formData
         .get('comment')
         ?.toString()
-        .trim();
+        .trim() || '';
 
 
     /* VALIDATION */
@@ -520,25 +505,104 @@ rsvpForm?.addEventListener(
     }
 
 
-    /* =========================================
-       TEMPORARY FRONT-END SUCCESS
-       შემდეგ ეტაპზე მივაბამთ Google Sheets-ს
-    ========================================= */
+    /* PREVENT DOUBLE SUBMIT */
 
-    console.log({
-      name,
-      attendance,
-      comment
-    });
+    if (submitButton?.disabled) {
+      return;
+    }
 
+    if (submitButton) {
+      submitButton.disabled = true;
+
+      submitButton.setAttribute(
+        'aria-busy',
+        'true'
+      );
+    }
 
     if (rsvpStatus) {
       rsvpStatus.textContent =
-        'მადლობა ♡ თქვენი პასუხი მიღებულია.';
+        'იგზავნება...';
     }
 
 
-    rsvpForm.reset();
+    try {
+
+      const response =
+        await fetch(
+          RSVP_ENDPOINT,
+          {
+            method: 'POST',
+
+            headers: {
+              'Content-Type':
+                'text/plain;charset=utf-8'
+            },
+
+            body: JSON.stringify({
+              name,
+              attendance,
+              message: comment
+            })
+          }
+        );
+
+
+      if (!response.ok) {
+        throw new Error(
+          `HTTP ${response.status}`
+        );
+      }
+
+
+      const result =
+        await response.json();
+
+
+      if (
+        !result ||
+        result.result !== 'success'
+      ) {
+
+        throw new Error(
+          result?.message ||
+          'RSVP request failed.'
+        );
+      }
+
+
+      if (rsvpStatus) {
+        rsvpStatus.textContent =
+          'მადლობა ♡ თქვენი პასუხი მიღებულია.';
+      }
+
+      rsvpForm.reset();
+
+
+    } catch (error) {
+
+      console.error(
+        'RSVP submission error:',
+        error
+      );
+
+      if (rsvpStatus) {
+        rsvpStatus.textContent =
+          'პასუხის გაგზავნა ვერ მოხერხდა. გთხოვთ, სცადოთ თავიდან.';
+      }
+
+
+    } finally {
+
+      if (submitButton) {
+        submitButton.disabled = false;
+
+        submitButton.removeAttribute(
+          'aria-busy'
+        );
+      }
+
+    }
 
   }
 );
@@ -580,12 +644,10 @@ document.addEventListener(
       return;
     }
 
-
     const openModalElement =
       document.querySelector(
         '.modal-overlay.is-open'
       );
-
 
     /* MODAL FIRST */
 
@@ -597,7 +659,6 @@ document.addEventListener(
 
       return;
     }
-
 
     /* THEN INVITATION */
 
