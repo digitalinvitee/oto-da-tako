@@ -1,5 +1,19 @@
-@import url('https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;500;600&display=swap');
 
+@font-face {
+  font-family: "GL Kupiura";
+  src: url("assets/gl-kupiura-medium-37268379451.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "GL Dumbadze";
+  src: url("assets/gl-dumbadze-garnituri-semi-bold-22441730243.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
 :root{
   --deep:#10170c;
   --deep-2:#182210;
@@ -675,12 +689,12 @@ a{
 
   color:#263120;
 
-  font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+ font-family:
+  "KUPIURA",
+  Georgia,
+  serif;
 
-  font-size:21px;
+  font-size:27px;
   line-height:1.08;
 
   font-weight:500;
@@ -3690,5 +3704,232 @@ a{
     line-height:1.4;
 
     font-weight:500;
+  }
+}
+
+/* =========================================================
+   FINAL PRODUCTION FIXES — 10 AUG 2026
+   Typography + mobile details + flower + RSVP/iOS
+========================================================= */
+
+@font-face{
+  font-family:"GL Dumbadze";
+  src:url("assets/gl-dumbadze-garnituri-semi-bold-22441730243.ttf") format("truetype");
+  font-weight:600;
+  font-style:normal;
+  font-display:swap;
+}
+
+@font-face{
+  font-family:"GL Kupiura";
+  src:url("assets/gl-kupiura-medium-37268379451.ttf") format("truetype");
+  font-weight:500;
+  font-style:normal;
+  font-display:swap;
+}
+
+/* Decorative Georgian headings */
+.lace-names,
+.details-title,
+.details-paper-header h2,
+.rsvp-card-copy h3,
+.rsvp-paper-header h2{
+  font-family:"GL Dumbadze","Noto Serif Georgian",Georgia,serif;
+}
+
+/* Secondary elegant Georgian copy */
+.lace-intro,
+.lace-date,
+.details-date,
+.details-event-copy strong,
+.rsvp-intro{
+  font-family:"GL Kupiura","Noto Serif Georgian",Georgia,serif;
+}
+
+/* RSVP textarea must never resize the layout */
+.rsvp-paper-form textarea{
+  resize:none;
+}
+
+@media (max-width:430px){
+  /* Flower bridge: keep desktop untouched; move down/right on phone */
+  .flower-bridge{
+    top:780px;
+    right:8px;
+    width:118px;
+  }
+
+  /* Details: content sits lower, larger and centered on the paper */
+  .details-paper-content{
+    top:18.5%;
+    right:8.5%;
+    bottom:7%;
+    left:8.5%;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    padding:0 2px;
+    overflow:visible;
+    transform:translateY(10px);
+  }
+
+  .details-paper-header{
+    margin:0 0 15px;
+  }
+
+  .details-paper-header h2{
+    font-size:27px;
+    line-height:1.08;
+    font-weight:600;
+    white-space:nowrap;
+  }
+
+  .details-date{
+    margin-top:8px;
+    font-size:14px;
+    font-weight:600;
+  }
+
+  .details-paper-header .details-hint{
+    margin-top:10px;
+    font-size:9px;
+    line-height:1.3;
+  }
+
+  .details-timeline{
+    width:100%;
+    gap:0;
+    margin-top:2px;
+  }
+
+  .details-event{
+    grid-template-columns:62px 1fr;
+    gap:13px;
+    min-height:70px;
+    padding:9px 6px;
+  }
+
+  .details-event time{
+    font-size:17px;
+    font-weight:700;
+  }
+
+  .details-event-copy strong{
+    font-size:13px;
+    line-height:1.25;
+    font-weight:600;
+  }
+
+  .details-event-copy span{
+    font-size:9.5px;
+    line-height:1.35;
+  }
+
+  /* RSVP: entire form + submit button visible without inner scrolling */
+  #rsvpModal{
+    overflow:hidden;
+    padding:max(5px,env(safe-area-inset-top)) 6px max(5px,env(safe-area-inset-bottom));
+  }
+
+  .rsvp-paper-modal{
+    width:min(96vw,410px);
+    max-height:98svh;
+    overflow:hidden;
+  }
+
+  .rsvp-paper-content{
+    top:14.5%;
+    right:11.5%;
+    bottom:5.5%;
+    left:11.5%;
+    padding:3px 1px 4px;
+    overflow:visible;
+  }
+
+  .rsvp-paper-header{
+    margin-bottom:11px;
+  }
+
+  .rsvp-paper-header h2{
+    font-size:24px;
+    line-height:1.08;
+  }
+
+  .rsvp-intro{
+    margin-top:7px;
+    font-size:10px;
+    line-height:1.35;
+  }
+
+  .rsvp-paper-header .rsvp-deadline{
+    margin-top:8px;
+    padding-top:7px;
+    font-size:8px;
+    line-height:1.25;
+  }
+
+  .rsvp-paper-header .rsvp-deadline strong{
+    margin-top:4px;
+    font-size:12px;
+  }
+
+  .rsvp-field{
+    margin-bottom:9px;
+  }
+
+  .rsvp-field label,
+  .rsvp-attendance legend{
+    margin-bottom:5px;
+    font-size:10px;
+    line-height:1.2;
+  }
+
+  /* 16px prevents Safari auto-zoom while typing */
+  .rsvp-paper-form input[type="text"],
+  .rsvp-paper-form textarea{
+    padding:5px 1px 4px;
+    font-size:16px;
+    line-height:1.15;
+  }
+
+  .rsvp-paper-form textarea{
+    min-height:38px;
+    height:38px;
+    resize:none;
+  }
+
+  .rsvp-attendance{
+    margin:1px 0 8px;
+  }
+
+  .rsvp-option{
+    gap:7px;
+    margin-bottom:5px;
+    font-size:9px;
+    line-height:1.25;
+  }
+
+  .rsvp-option input[type="radio"]{
+    width:14px;
+    height:14px;
+  }
+
+  .rsvp-paper-form .rsvp-submit{
+    margin-top:3px;
+    padding:10px 12px;
+    font-size:10px;
+  }
+
+  .rsvp-status,
+  #rsvpStatus{
+    min-height:14px;
+    margin-top:6px;
+    font-size:8px;
+    line-height:1.25;
+  }
+
+  .rsvp-paper-footer{
+    margin-top:7px;
+    padding-top:6px;
   }
 }
