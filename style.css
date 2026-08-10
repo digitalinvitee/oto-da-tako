@@ -672,56 +672,26 @@ a{
 
 
 /* "ოთო & თაკო" */
-
 .lace-names{
-  display:flex;
-  align-items:center;
-  justify-content:center;
+  font-family:
+    "GL Kupiura",
+    "Noto Serif Georgian",
+    Georgia,
+    serif;
 
-  gap:5px;
-
-  margin:0;
-
-  color:#263120;
-
- font-family:
-  "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
-
-  font-size:25px;
-  line-height:1.08;
-
+  font-size:20px;
+  line-height:1.15;
   font-weight:500;
-  font-style:normal;
-
-  letter-spacing:-.45px;
-
-  white-space:nowrap;
+  letter-spacing:.2px;
 }
 
 .lace-names span{
-  display:inline-block;
-
-  margin:0 1px;
-
-  color:#4c5544;
-
-  font-family:
-    Georgia,
-    "Times New Roman",
-    serif;
-
-  font-size:13px;
-  line-height:1;
-
-  font-weight:400;
-  font-style:italic;
-
-  opacity:.72;
-
-  transform:translateY(1px);
+  font-family:inherit;
+  font-size:inherit;
+  font-weight:inherit;
+  line-height:inherit;
+  letter-spacing:inherit;
 }
-
-
 /* DATE */
 
 .lace-date{
@@ -3498,4 +3468,165 @@ a{
     animation:none !important;
     opacity:1;
   }
+}
+/* =========================================================
+   RSVP MOBILE — DESKTOP-LIKE SPACING
+========================================================= */
+
+@media (max-width:430px){
+
+  #rsvpModal{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:
+      max(6px, env(safe-area-inset-top))
+      6px
+      max(6px, env(safe-area-inset-bottom));
+
+    overflow:hidden;
+  }
+
+  .rsvp-paper-modal{
+    width:min(94vw,400px);
+    max-height:94svh;
+
+    margin:auto;
+
+    overflow:visible;
+
+    transform:translateY(12px);
+  }
+
+  .rsvp-paper-content{
+    top:18%;
+    right:11%;
+    bottom:7%;
+    left:11%;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:0 2px;
+
+    overflow:visible;
+  }
+
+  .rsvp-paper-header{
+    top:0;
+
+    margin:0 0 24px;
+
+    padding-top:6px;
+  }
+
+  .rsvp-paper-header h2{
+    margin:0;
+
+    font-size:24px;
+    line-height:1.12;
+    font-weight:600;
+
+    white-space:nowrap;
+  }
+
+  .rsvp-intro{
+    margin-top:10px;
+
+    font-size:10.5px;
+    line-height:1.5;
+
+    font-weight:500;
+  }
+
+  .rsvp-field{
+    margin-bottom:18px;
+  }
+
+  .rsvp-field label,
+  .rsvp-attendance legend{
+    margin-bottom:8px;
+
+    font-size:10.5px;
+    line-height:1.3;
+
+    font-weight:700;
+  }
+
+  .rsvp-paper-form input[type="text"],
+  .rsvp-paper-form textarea{
+    padding:
+      8px 2px 8px;
+
+    font-size:16px !important;
+    line-height:1.3;
+  }
+
+  .rsvp-paper-form textarea{
+    min-height:58px;
+    height:58px;
+
+    resize:none;
+  }
+
+  .rsvp-attendance{
+    margin:
+      2px 0 18px;
+  }
+
+  .rsvp-option{
+    gap:9px;
+
+    margin-bottom:9px;
+
+    font-size:10px;
+    line-height:1.4;
+  }
+
+  .rsvp-option input[type="radio"]{
+    width:15px;
+    height:15px;
+  }
+
+  .rsvp-submit{
+    width:100%;
+
+    margin-top:6px;
+
+    padding:
+      12px 14px;
+
+    font-size:10.5px;
+
+    font-weight:700;
+  }
+
+  #rsvpStatus,
+  .rsvp-status{
+    min-height:15px;
+
+    margin-top:8px;
+
+    font-size:8.5px;
+    line-height:1.3;
+  }
+
+  .rsvp-close{
+    top:7%;
+    right:6%;
+  }
+}
+/* ALL MAIN TITLES — SAME FONT AS "ოთო და თაკო" */
+
+.lace-names,
+.details-title,
+.details-paper-header h2,
+.rsvp-card-copy h3,
+.rsvp-paper-header h2{
+  font-family:
+    "GL Kupiura",
+    "Noto Serif Georgian",
+    Georgia,
+    serif;
 }
