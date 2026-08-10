@@ -1,4 +1,3 @@
-
 @font-face {
   font-family: "GL Kupiura";
   src: url("assets/gl-kupiura-medium-37268379451.ttf") format("truetype");
@@ -543,9 +542,7 @@ a{
   color:#283322;
 
   font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+    "GL Dumbadze", "Noto Serif Georgian", Georgia, serif;
 
   font-size:20px;
   line-height:1.15;
@@ -563,7 +560,7 @@ a{
 
   font-size:8.5px;
   line-height:1.2;
-  font-weight:600;
+  font-weight: 700;
   letter-spacing:.2px;
   text-align:center;
   opacity:.95;
@@ -661,9 +658,7 @@ a{
   color:#34402f;
 
   font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+    "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
 
   font-size:12px;
   line-height:1.42;
@@ -690,11 +685,9 @@ a{
   color:#263120;
 
  font-family:
-  "KUPIURA",
-  Georgia,
-  serif;
+  "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
 
-  font-size:27px;
+  font-size:25px;
   line-height:1.08;
 
   font-weight:500;
@@ -737,9 +730,7 @@ a{
   color:#364130;
 
   font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+    "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
 
   font-size:9.5px;
   line-height:1;
@@ -1087,7 +1078,7 @@ a{
 
   margin-top:28px;
 
-  color:#35412f;
+  color:#f4f0e6;
 
   font-size:0;
   line-height:1;
@@ -1100,12 +1091,12 @@ a{
 }
 
 .rsvp-card-copy small::after{
-  content:"შეავსეთ ანკეტა";
+  content:"დააჭირეთ შესავსებად";
 
-  font-size:9px;
+  font-size: 9.5px;
   line-height:1;
 
-  font-weight:500;
+  font-weight: 700;
 
   letter-spacing:.7px;
 }
@@ -1125,7 +1116,7 @@ a{
     0 auto 10px;
 
   background:
-    rgba(47,58,43,.38);
+    rgba(244,240,230,.55);
 }
 
 /* =========================================================
@@ -1662,137 +1653,6 @@ a{
 
 
 /* =========================================================
-   16. RESPONSIVE
-========================================================= */
-
-@media (max-width:430px){
-
-  :root{
-    --canvas-w:100vw;
-  }
-
-
-  .collage{
-    width:100vw;
-  }
-}
-
-
-@media (max-width:390px){
-
-  .opening-stage{
-    width:100%;
-  }
-
-
-  .opening-envelope{
-    width:72vw;
-  }
-
-
-  .intro-butterfly{
-    width:68px;
-  }
-
-
-  .intro-butterfly-left{
-    left:1%;
-  }
-
-
-  .intro-butterfly-right{
-    right:1%;
-  }
-}
-
-
-@media (max-width:350px){
-
-  .opening-envelope{
-    width:74vw;
-  }
-
-
-  .intro-butterfly{
-    width:58px;
-  }
-}
-
-
-/* =========================================================
-   MAIN COLLAGE — MOBILE COMPOSITION
-========================================================= */
-
-@media (max-width:430px){
-
-  .details-wrap{
-    left:50%;
-    width:min(310px,88vw);
-    height:165px;
-    transform:translateX(-50%);
-  }
-
-  .music-control{
-    top:438px;
-    left:8px;
-    width:122px;
-    height:122px;
-  }
-
-  .flower-bridge{
-    top:740px;
-  }
-
-  .photo-cluster{
-    top:825px;
-  }
-}
-
-@media (max-width:390px){
-
-  .details-title{
-    font-size:19px;
-  }
-
-  .details-hint{
-    font-size:8px;
-  }
-
-  .lace-intro{
-    font-size:11.5px;
-  }
-
-  .lace-names{
-    font-size:20px;
-  }
-
-  .lace-names span{
-    font-size:12px;
-  }
-
-  .lace-date{
-    font-size:9px;
-  }
-}
-
-@media (max-width:350px){
-
-  .details-wrap{
-    width:90vw;
-  }
-
-  .details-title{
-    font-size:18px;
-  }
-
-  .music-control{
-    left:4px;
-    width:112px;
-    height:112px;
-  }
-}
-
-/* =========================================================
    17. REDUCED MOTION
 ========================================================= */
 
@@ -2204,9 +2064,7 @@ a{
   color:#30392b;
 
   font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+    "GL Dumbadze", "Noto Serif Georgian", Georgia, serif;
 
   text-align:center;
 
@@ -2366,9 +2224,7 @@ a{
   color:#394632;
 
   font-family:
-    Georgia,
-    "Times New Roman",
-    serif;
+    "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
 
   font-size:15px;
   line-height:1;
@@ -2419,94 +2275,6 @@ a{
    MAIN LOCATION
 ========================================================= */
 
-.details-main-location{
-  display:block;
-
-  margin-top:18px;
-
-  padding:
-    15px 10px;
-
-  color:#34402f;
-
-  text-align:center;
-
-  text-decoration:none;
-
-  border:
-    1px solid rgba(66,78,56,.18);
-
-  background:
-    rgba(255,255,255,.12);
-
-  transition:
-    transform .3s ease,
-    background .3s ease;
-}
-
-
-.details-main-location:hover{
-  transform:
-    translateY(-2px);
-
-  background:
-    rgba(255,255,255,.22);
-}
-
-
-.details-main-location small{
-  display:block;
-
-  margin-bottom:6px;
-
-  color:#7b8074;
-
-  font-size:6.5px;
-
-  letter-spacing:.5px;
-}
-
-
-.details-main-location strong{
-  display:block;
-
-  color:#35412f;
-
-  font-size:11px;
-  line-height:1.3;
-
-  font-weight:600;
-}
-
-
-.details-main-location span{
-  display:block;
-
-  margin-top:5px;
-
-  color:#686f61;
-
-  font-size:7.5px;
-  line-height:1.45;
-}
-
-
-.details-main-location em{
-  display:block;
-
-  margin-top:10px;
-
-  color:#4d5944;
-
-  font-size:7px;
-
-  font-style:normal;
-
-  text-decoration:underline;
-
-  text-underline-offset:3px;
-}
-
 
 /* =========================================================
    CLOSE BUTTON
@@ -2537,8 +2305,7 @@ a{
   color:#3b4535;
 
   font-family:
-    Georgia,
-    serif;
+    "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
 
   font-size:21px;
   line-height:1;
@@ -2548,207 +2315,6 @@ a{
   box-shadow:
     0 5px 12px rgba(20,27,17,.10);
 }
-
-
-/* =========================================================
-   DETAILS MODAL — MOBILE
-========================================================= */
-
-@media (max-width:430px){
-
-  #detailsModal{
-    align-items:start;
-
-    padding:
-      max(8px, env(safe-area-inset-top))
-      8px
-      max(18px, env(safe-area-inset-bottom));
-
-    overflow-y:auto;
-    -webkit-overflow-scrolling:touch;
-  }
-
-
-  .details-paper-modal{
-    width:min(96vw,400px);
-
-    margin:
-      max(8px, env(safe-area-inset-top))
-      auto
-      max(26px, env(safe-area-inset-bottom));
-  }
-
-
-  .details-paper-content{
-    top:14.2%;
-    right:11.5%;
-    bottom:5.3%;
-    left:11.5%;
-
-    padding:
-      6px 2px 28px;
-
-    overflow-y:auto;
-    overscroll-behavior:contain;
-    -webkit-overflow-scrolling:touch;
-  }
-
-
-  .details-paper-header{
-    margin-bottom:14px;
-  }
-
-
-  .details-paper-header h2{
-    font-size:21px;
-    line-height:1.16;
-
-    white-space:nowrap;
-  }
-
-
-  .details-date{
-    margin-top:8px;
-
-    font-size:11.5px;
-  }
-
-
-  .details-paper-header .details-hint{
-    margin-top:10px;
-
-    font-size:7.8px;
-    line-height:1.4;
-  }
-
-
-  .details-timeline{
-    gap:2px;
-
-    margin-top:10px;
-  }
-
-
-  .details-event{
-    grid-template-columns:
-      48px 1fr;
-
-    gap:9px;
-
-    min-height:54px;
-
-    padding:
-      7px 4px;
-  }
-
-
-  .details-event time{
-    font-size:13px;
-  }
-
-
-  .details-event-copy{
-    gap:3px;
-  }
-
-
-  .details-event-copy strong{
-    font-size:10px;
-    line-height:1.3;
-  }
-
-
-  .details-event-copy span{
-    font-size:7.7px;
-    line-height:1.4;
-  }
-
-
-  .details-main-location{
-    margin-top:10px;
-
-    padding:
-      10px 7px;
-  }
-
-
-  .details-main-location small{
-    margin-bottom:4px;
-
-    font-size:6px;
-  }
-
-
-  .details-main-location strong{
-    font-size:10px;
-  }
-
-
-  .details-main-location span{
-    margin-top:4px;
-
-    font-size:7px;
-  }
-
-
-  .details-main-location em{
-    margin-top:7px;
-
-    font-size:6.5px;
-  }
-
-
-  .details-close{
-    top:6.2%;
-    right:5.5%;
-  }
-}
-
-
-@media (max-width:350px){
-
-  .details-paper-modal{
-    width:98vw;
-  }
-
-
-  .details-paper-content{
-    top:13.8%;
-    right:10.5%;
-    left:10.5%;
-  }
-
-
-  .details-paper-header h2{
-    font-size:19px;
-  }
-
-
-  .details-event{
-    grid-template-columns:
-      44px 1fr;
-
-    gap:8px;
-
-    min-height:51px;
-  }
-
-
-  .details-event time{
-    font-size:12px;
-  }
-
-
-  .details-event-copy strong{
-    font-size:9.3px;
-  }
-
-
-  .details-event-copy span{
-    font-size:7.2px;
-  }
-}
-
 
 /* =========================================================
    28. RSVP PAPER MODAL — CUSTOM IMAGE CARD
@@ -2927,27 +2493,6 @@ a{
 
 /* ოთო & თაკო */
 
-.rsvp-eyebrow{
-  display:block;
-
-  margin-bottom:10px;
-
-  color:#59634f;
-
-  font-family:
-    Georgia,
-    "Times New Roman",
-    serif;
-
-  font-size:10px;
-  line-height:1;
-
-  font-weight:600;
-  font-style:italic;
-
-  letter-spacing:.8px;
-}
-
 
 /* სტუმრის ანკეტა */
 
@@ -2957,9 +2502,7 @@ a{
   color:#283322;
 
   font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+    "GL Dumbadze", "Noto Serif Georgian", Georgia, serif;
 
   font-size:27px;
   line-height:1.2;
@@ -2990,42 +2533,8 @@ a{
    DEADLINE
 ========================================================= */
 
-.rsvp-paper-header .rsvp-deadline{
-  max-width:230px;
-
-  margin:
-    17px auto 0;
-
-  padding-top:13px;
-
-  border-top:
-    1px solid rgba(71,81,61,.20);
-
-  color:#60695a;
-
-  font-size:9px;
-  line-height:1.45;
-
-  font-weight:500;
-}
-
 
 /* 20.08.2026 */
-
-.rsvp-paper-header .rsvp-deadline strong{
-  display:block;
-
-  margin-top:6px;
-
-  color:#35402f;
-
-  font-size:13px;
-  line-height:1;
-
-  font-weight:700;
-
-  letter-spacing:.4px;
-}
 
 
 /* =========================================================
@@ -3060,9 +2569,7 @@ a{
   color:#303b2b;
 
   font-family:
-    "Noto Serif Georgian",
-    Georgia,
-    serif;
+    "GL Kupiura", "Noto Serif Georgian", Georgia, serif;
 
   font-size:11px;
   line-height:1.35;
@@ -3114,7 +2621,7 @@ a{
 .rsvp-paper-form textarea{
   min-height:65px;
 
-  resize:vertical;
+  resize:none;
 }
 
 
@@ -3283,47 +2790,6 @@ a{
    FOOTER
 ========================================================= */
 
-.rsvp-paper-footer{
-  margin-top:18px;
-
-  padding-top:13px;
-
-  border-top:
-    1px solid rgba(71,81,61,.16);
-
-  text-align:center;
-}
-
-
-.rsvp-paper-footer span{
-  display:block;
-
-  margin-bottom:5px;
-
-  color:#787d70;
-
-  font-size:6.5px;
-  line-height:1.2;
-}
-
-
-.rsvp-paper-footer strong{
-  display:block;
-
-  color:#3f4938;
-
-  font-family:
-    Georgia,
-    "Times New Roman",
-    serif;
-
-  font-size:13px;
-  line-height:1;
-
-  font-weight:400;
-  font-style:italic;
-}
-
 
 /* =========================================================
    RSVP OPEN ANIMATION
@@ -3374,172 +2840,57 @@ a{
 }
 
 
-/* content stagger */
+/* =========================================================
+   RSVP CONTENT STAGGER
+========================================================= */
 
-#rsvpModal.is-open
-.rsvp-paper-header{
+#rsvpModal.is-open .rsvp-paper-header{
   animation:
     rsvpContentReveal
     .62s ease .24s both;
 }
 
-
-#rsvpModal.is-open
-.rsvp-field:nth-of-type(1){
+#rsvpModal.is-open .rsvp-field:nth-of-type(1){
   animation:
     rsvpContentReveal
     .62s ease .34s both;
 }
 
-
-#rsvpModal.is-open
-.rsvp-attendance{
+#rsvpModal.is-open .rsvp-attendance{
   animation:
     rsvpContentReveal
     .62s ease .43s both;
 }
 
-
-#rsvpModal.is-open
-.rsvp-field:nth-of-type(2){
+#rsvpModal.is-open .rsvp-field:nth-of-type(2){
   animation:
     rsvpContentReveal
     .62s ease .52s both;
 }
 
-
-#rsvpModal.is-open
-.rsvp-submit{
+#rsvpModal.is-open .rsvp-submit{
   animation:
     rsvpContentReveal
     .62s ease .61s both;
 }
 
 
-#rsvpModal.is-open
-.rsvp-paper-footer{
-  animation:
-    rsvpContentReveal
-    .62s ease .68s both;
-}
-
+/* =========================================================
+   RSVP CONTENT REVEAL ANIMATION
+========================================================= */
 
 @keyframes rsvpContentReveal{
 
   from{
     opacity:0;
-
-    transform:
-      translateY(9px);
+    transform:translateY(9px);
   }
-
 
   to{
     opacity:1;
-
-    transform:
-      translateY(0);
+    transform:translateY(0);
   }
 }
-
-
-/* =========================================================
-   RSVP MOBILE
-========================================================= */
-
-@media (max-width:390px){
-
-  #rsvpModal{
-    padding:
-      max(8px, env(safe-area-inset-top))
-      8px
-      max(8px, env(safe-area-inset-bottom));
-  }
-
-
-  .rsvp-paper-modal{
-    width:min(97vw,410px);
-  }
-
-
-  .rsvp-paper-content{
-    top:15%;
-    right:12%;
-    bottom:7%;
-    left:12%;
-
-    padding:
-      8px 2px 15px;
-  }
-
-
-  .rsvp-paper-header{
-    margin-bottom:18px;
-  }
-
-
-  .rsvp-paper-header h2{
-    font-size:23px;
-  }
-
-
-  .rsvp-intro{
-    font-size:10px;
-    line-height:1.5;
-  }
-
-
-  .rsvp-field{
-    margin-bottom:15px;
-  }
-
-
-  .rsvp-paper-form input[type="text"],
-  .rsvp-paper-form textarea{
-    font-size:10px;
-  }
-
-
-  .rsvp-field label,
-  .rsvp-attendance legend{
-    font-size:10px;
-  }
-
-
-  .rsvp-option{
-    font-size:9.2px;
-  }
-
-
-  .rsvp-paper-footer{
-    margin-top:15px;
-  }
-}
-
-
-/* =========================================================
-   RSVP VERY SMALL MOBILE
-========================================================= */
-
-@media (max-width:350px){
-
-  .rsvp-paper-content{
-    top:14.7%;
-    right:11%;
-    left:11%;
-  }
-
-
-  .rsvp-paper-header h2{
-    font-size:20px;
-  }
-
-
-  .rsvp-paper-header .rsvp-deadline{
-    margin-top:13px;
-  }
-}
-
 
 /* =========================================================
    RSVP REDUCED MOTION
@@ -3556,64 +2907,255 @@ a{
     animation:none !important;
   }
 }
+/* =========================================================
+   OPENING HINT + INVITÉ SIGNATURE
+========================================================= */
+
 .opening-hint{
   position:absolute;
+  z-index:8;
 
   left:50%;
   bottom:12%;
 
-  transform:translateX(-50%);
-
-  width:100%;
+  width:min(90vw,520px);
 
   margin:0;
 
-  color:#f3efe5;
+  transform:translateX(-50%);
 
-  text-align:center;
+  color:rgba(244,240,230,.9);
 
-  font-size:11px;
+  font-family:
+    "GL Kupiura",
+    "Noto Serif Georgian",
+    Georgia,
+    serif;
+
+  font-size:10.5px;
   line-height:1.4;
   font-weight:500;
 
-  letter-spacing:.35px;
+  letter-spacing:.15px;
 
-  opacity:.9;
+  text-align:center;
 
   pointer-events:none;
 
-  animation:openingHintPulse 2.4s ease-in-out infinite;
+  animation:openingHintPulse 2.5s ease-in-out infinite;
 }
 
 @keyframes openingHintPulse{
   0%,
   100%{
-    opacity:.65;
+    opacity:.64;
   }
 
   50%{
     opacity:1;
   }
 }
+
+.opening .invite-footer{
+  position:absolute;
+  z-index:20;
+
+  left:50%;
+  bottom:max(20px, env(safe-area-inset-bottom));
+
+  transform:translateX(-50%);
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+  gap:7px;
+
+  width:max-content;
+
+  color:rgba(244,240,230,.66);
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+}
+
+.opening .invite-footer span{
+  font-size:7px;
+  line-height:1;
+
+  font-style:italic;
+  font-weight:400;
+
+  letter-spacing:.45px;
+}
+
+.opening .invite-footer a{
+  position:relative;
+
+  color:#f4f0e6;
+
+  font-size:9px;
+  line-height:1;
+
+  font-weight:600;
+
+  letter-spacing:2px;
+
+  text-decoration:none;
+}
+
+.opening .invite-footer a::after{
+  content:"";
+
+  position:absolute;
+
+  left:50%;
+  bottom:-6px;
+
+  width:18px;
+  height:1px;
+
+  transform:translateX(-50%);
+
+  background:rgba(244,240,230,.34);
+}
+
+
 /* =========================================================
-   FINAL MOBILE OVERRIDES
-   Desktop layout remains unchanged.
+   RSVP HEADER — DESKTOP + MOBILE
+========================================================= */
+
+.rsvp-paper-header{
+  position:relative;
+  top:12px;
+
+  margin-bottom:34px;
+}
+
+
+/* =========================================================
+   MOBILE — OPENING + MAIN COLLAGE
 ========================================================= */
 
 @media (max-width:430px){
 
-  /* POLAROID FLOWER — mobile only */
-   .flower-bridge{
-    top:720px;
-    right:25px;
+  :root{
+    --canvas-w:100vw;
   }
 
-  /* DETAILS MODAL CONTENT — mobile only */
+  .collage{
+    width:100vw;
+  }
+
+  .opening-stage{
+    width:100%;
+  }
+
+  .opening-envelope{
+    width:72vw;
+  }
+
+  .intro-butterfly{
+    width:68px;
+  }
+
+  .intro-butterfly-left{
+    left:1%;
+  }
+
+  .intro-butterfly-right{
+    right:1%;
+  }
+
+  .details-wrap{
+    left:50%;
+
+    width:min(310px,88vw);
+    height:165px;
+
+    transform:translateX(-50%);
+  }
+
+  .details-title{
+    font-size:19px;
+  }
+
+  .details-hint{
+    font-size:8px;
+  }
+
+  .music-control{
+    top:438px;
+    left:8px;
+
+    width:122px;
+    height:122px;
+  }
+
+  /* Polaroid flower — mobile only */
+  .flower-bridge{
+    top:780px;
+    right:8px;
+  }
+
+  .photo-cluster{
+    top:825px;
+  }
+
+  .lace-intro{
+    font-size:11.5px;
+  }
+
+  .lace-names{
+    font-size:20px;
+  }
+
+  .lace-names span{
+    font-size:12px;
+  }
+
+  .lace-date{
+    font-size:9px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE — DETAILS MODAL
+   Entire program visible without inner scrolling.
+========================================================= */
+
+@media (max-width:430px){
+
+  #detailsModal{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:
+      max(6px, env(safe-area-inset-top))
+      6px
+      max(6px, env(safe-area-inset-bottom));
+
+    overflow:hidden;
+  }
+
+  .details-paper-modal{
+    width:min(92vw,380px);
+    max-height:92svh;
+
+    margin:auto;
+
+    overflow:visible;
+  }
+
   .details-paper-content{
     top:17%;
-    left:9%;
-    right:9%;
-    bottom:6%;
+    right:8%;
+    bottom:5%;
+    left:8%;
 
     display:flex;
     flex-direction:column;
@@ -3621,315 +3163,339 @@ a{
 
     padding:0;
 
-    transform:translateY(18px);
+    overflow:visible;
+
+    transform:none;
   }
 
   .details-paper-header{
-    margin:0 0 18px;
+    margin:0 0 11px;
+
     text-align:center;
   }
 
   .details-paper-header h2{
     margin:0;
 
-    font-size:25px;
-    line-height:1.15;
-    font-weight:600;
-
-    text-align:center;
-  }
-
-  .details-date{
-    margin-top:9px;
-
-    font-size:14px;
-    line-height:1.2;
-    font-weight:600;
-  }
-
-  .details-paper-header .details-hint{
-    margin-top:12px;
-
-    font-size:9px;
-    line-height:1.4;
-  }
-
-  .details-timeline{
-    width:100%;
-
-    margin-top:5px;
-
-    display:flex;
-    flex-direction:column;
-
-    gap:0;
-  }
-
-  .details-event{
-    display:grid;
-
-    grid-template-columns:60px 1fr;
-
-    align-items:center;
-
-    gap:14px;
-
-    min-height:72px;
-
-    padding:11px 7px;
-
-    text-align:left;
-  }
-
-  .details-event time{
-    font-size:17px;
-    line-height:1;
-
-    font-weight:700;
-  }
-
-  .details-event-copy{
-    gap:4px;
-  }
-
-  .details-event-copy strong{
-    font-size:13px;
-    line-height:1.3;
-
-    font-weight:700;
-  }
-
-  .details-event-copy span{
-    font-size:9.5px;
-    line-height:1.4;
-
-    font-weight:500;
-  }
-}
-
-/* =========================================================
-   FINAL PRODUCTION FIXES — 10 AUG 2026
-   Typography + mobile details + flower + RSVP/iOS
-========================================================= */
-
-@font-face{
-  font-family:"GL Dumbadze";
-  src:url("assets/gl-dumbadze-garnituri-semi-bold-22441730243.ttf") format("truetype");
-  font-weight:600;
-  font-style:normal;
-  font-display:swap;
-}
-
-@font-face{
-  font-family:"GL Kupiura";
-  src:url("assets/gl-kupiura-medium-37268379451.ttf") format("truetype");
-  font-weight:500;
-  font-style:normal;
-  font-display:swap;
-}
-
-/* Decorative Georgian headings */
-.lace-names,
-.details-title,
-.details-paper-header h2,
-.rsvp-card-copy h3,
-.rsvp-paper-header h2{
-  font-family:"GL Dumbadze","Noto Serif Georgian",Georgia,serif;
-}
-
-/* Secondary elegant Georgian copy */
-.lace-intro,
-.lace-date,
-.details-date,
-.details-event-copy strong,
-.rsvp-intro{
-  font-family:"GL Kupiura","Noto Serif Georgian",Georgia,serif;
-}
-
-/* RSVP textarea must never resize the layout */
-.rsvp-paper-form textarea{
-  resize:none;
-}
-
-@media (max-width:430px){
-  /* Flower bridge: keep desktop untouched; move down/right on phone */
-  .flower-bridge{
-    top:780px;
-    right:8px;
-    width:118px;
-  }
-
-  /* Details: content sits lower, larger and centered on the paper */
-  .details-paper-content{
-    top:18.5%;
-    right:8.5%;
-    bottom:7%;
-    left:8.5%;
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    padding:0 2px;
-    overflow:visible;
-    transform:translateY(10px);
-  }
-
-  .details-paper-header{
-    margin:0 0 15px;
-  }
-
-  .details-paper-header h2{
-    font-size:27px;
+    font-size:23px;
     line-height:1.08;
     font-weight:600;
+
+    letter-spacing:-.2px;
+
     white-space:nowrap;
   }
 
   .details-date{
-    margin-top:8px;
-    font-size:14px;
+    margin-top:7px;
+
+    font-size:12px;
+    line-height:1.2;
     font-weight:600;
   }
 
   .details-paper-header .details-hint{
-    margin-top:10px;
-    font-size:9px;
+    margin-top:8px;
+
+    font-size:8px;
     line-height:1.3;
+    font-weight:600;
   }
 
   .details-timeline{
     width:100%;
+
     gap:0;
+
     margin-top:2px;
   }
 
   .details-event{
-    grid-template-columns:62px 1fr;
-    gap:13px;
-    min-height:70px;
-    padding:9px 6px;
+    grid-template-columns:54px 1fr;
+
+    gap:10px;
+
+    min-height:59px;
+
+    padding:6px 4px;
   }
 
   .details-event time{
-    font-size:17px;
+    font-size:15px;
     font-weight:700;
   }
 
+  .details-event-copy{
+    gap:3px;
+  }
+
   .details-event-copy strong{
-    font-size:13px;
-    line-height:1.25;
-    font-weight:600;
+    font-size:11.5px;
+    line-height:1.22;
+    font-weight:700;
   }
 
   .details-event-copy span{
-    font-size:9.5px;
-    line-height:1.35;
+    font-size:8.5px;
+    line-height:1.3;
+    font-weight:500;
   }
 
-  /* RSVP: entire form + submit button visible without inner scrolling */
+  .details-close{
+    top:6.2%;
+    right:5.5%;
+  }
+}
+
+
+/* =========================================================
+   MOBILE — RSVP MODAL
+   Entire form + submit visible, card sits slightly lower.
+========================================================= */
+
+@media (max-width:430px){
+
   #rsvpModal{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:
+      max(5px, env(safe-area-inset-top))
+      5px
+      max(5px, env(safe-area-inset-bottom));
+
     overflow:hidden;
-    padding:max(5px,env(safe-area-inset-top)) 6px max(5px,env(safe-area-inset-bottom));
   }
 
   .rsvp-paper-modal{
-    width:min(96vw,410px);
-    max-height:98svh;
-    overflow:hidden;
+    width:min(92vw,380px);
+    max-height:92svh;
+
+    margin:auto;
+
+    overflow:visible;
+
+    transform:translateY(14px);
   }
 
   .rsvp-paper-content{
-    top:14.5%;
-    right:11.5%;
-    bottom:5.5%;
-    left:11.5%;
-    padding:3px 1px 4px;
+    top:19.5%;
+    right:10.5%;
+    bottom:5%;
+    left:10.5%;
+
+    display:flex;
+    flex-direction:column;
+
+    padding:0 1px;
+
     overflow:visible;
+
+    overscroll-behavior:auto;
   }
 
   .rsvp-paper-header{
-    margin-bottom:11px;
+    top:0;
+
+    margin:0 0 9px;
+
+    padding-top:4px;
+
+    transform:none;
   }
 
   .rsvp-paper-header h2{
-    font-size:24px;
+    margin:0;
+
+    font-size:22px;
     line-height:1.08;
+    font-weight:600;
+
+    letter-spacing:-.2px;
+
+    white-space:nowrap;
   }
 
   .rsvp-intro{
     margin-top:7px;
-    font-size:10px;
-    line-height:1.35;
-  }
 
-  .rsvp-paper-header .rsvp-deadline{
-    margin-top:8px;
-    padding-top:7px;
-    font-size:8px;
-    line-height:1.25;
-  }
-
-  .rsvp-paper-header .rsvp-deadline strong{
-    margin-top:4px;
-    font-size:12px;
+    font-size:9.5px;
+    line-height:1.34;
+    font-weight:500;
   }
 
   .rsvp-field{
-    margin-bottom:9px;
+    margin-bottom:7px;
   }
 
   .rsvp-field label,
   .rsvp-attendance legend{
-    margin-bottom:5px;
-    font-size:10px;
+    margin-bottom:4px;
+
+    font-size:9.5px;
     line-height:1.2;
+    font-weight:700;
   }
 
-  /* 16px prevents Safari auto-zoom while typing */
+  /*
+    16px prevents iOS Safari from automatically zooming the page
+    when a guest focuses the name or message field.
+  */
   .rsvp-paper-form input[type="text"],
-  .rsvp-paper-form textarea{
-    padding:5px 1px 4px;
-    font-size:16px;
-    line-height:1.15;
+  .rsvp-paper-form textarea,
+  .rsvp-paper-form select{
+    padding:4px 1px;
+
+    font-size:16px !important;
+    line-height:1.1;
   }
 
   .rsvp-paper-form textarea{
-    min-height:38px;
-    height:38px;
+    height:34px;
+    min-height:34px;
+
     resize:none;
   }
 
   .rsvp-attendance{
-    margin:1px 0 8px;
+    margin:0 0 6px;
   }
 
   .rsvp-option{
-    gap:7px;
-    margin-bottom:5px;
-    font-size:9px;
-    line-height:1.25;
+    gap:6px;
+
+    margin-bottom:4px;
+
+    font-size:8.8px;
+    line-height:1.2;
   }
 
   .rsvp-option input[type="radio"]{
-    width:14px;
-    height:14px;
+    width:13px;
+    height:13px;
   }
 
+  .rsvp-submit,
   .rsvp-paper-form .rsvp-submit{
-    margin-top:3px;
-    padding:10px 12px;
+    width:100%;
+
+    margin-top:2px;
+
+    padding:9px 10px;
+
     font-size:10px;
+    font-weight:700;
   }
 
-  .rsvp-status,
-  #rsvpStatus{
-    min-height:14px;
-    margin-top:6px;
-    font-size:8px;
+  #rsvpStatus,
+  .rsvp-status{
+    min-height:12px;
+
+    margin-top:5px;
+
+    font-size:7.8px;
     line-height:1.25;
+    font-weight:600;
   }
 
-  .rsvp-paper-footer{
-    margin-top:7px;
-    padding-top:6px;
+  .rsvp-close{
+    top:7%;
+    right:6%;
+  }
+}
+
+
+/* =========================================================
+   SMALL PHONES
+========================================================= */
+
+@media (max-width:360px){
+
+  .opening-envelope{
+    width:74vw;
+  }
+
+  .intro-butterfly{
+    width:58px;
+  }
+
+  .details-wrap{
+    width:90vw;
+  }
+
+  .details-title{
+    font-size:18px;
+  }
+
+  .music-control{
+    left:4px;
+
+    width:112px;
+    height:112px;
+  }
+
+  .details-paper-modal,
+  .rsvp-paper-modal{
+    width:90vw;
+  }
+
+  .details-paper-header h2{
+    font-size:21px;
+  }
+
+  .details-event{
+    grid-template-columns:50px 1fr;
+
+    gap:8px;
+
+    min-height:55px;
+  }
+
+  .details-event time{
+    font-size:14px;
+  }
+
+  .details-event-copy strong{
+    font-size:10.8px;
+  }
+
+  .details-event-copy span{
+    font-size:8.1px;
+  }
+
+  .rsvp-paper-modal{
+    transform:translateY(10px);
+  }
+
+  .rsvp-paper-content{
+    top:19%;
+    right:9.5%;
+    left:9.5%;
+  }
+
+  .rsvp-paper-header h2{
+    font-size:20px;
+  }
+
+  .rsvp-intro{
+    font-size:8.7px;
+  }
+
+  .rsvp-option{
+    font-size:8.4px;
+  }
+}
+
+
+/* =========================================================
+   REDUCED MOTION — MOBILE SAFETY
+========================================================= */
+
+@media (prefers-reduced-motion:reduce){
+
+  .opening-hint{
+    animation:none !important;
+    opacity:1;
   }
 }
