@@ -17,7 +17,7 @@ const rsvpForm = document.getElementById('rsvpForm');
 const rsvpStatus = document.getElementById('rsvpStatus');
 
 const RSVP_ENDPOINT =
-  'https://script.google.com/macros/s/AKfycbyu0HCgYpK5ah0xRohuVA0S_waYbS12_Y_gxJeKFpF1HUZaxbBnBo4Dnhw3tY5P2tR3FA/exec';
+  'https://script.google.com/macros/s/AKfycbxDx41DC14PvzWN8vDiBveaPFxQbGSnqvCBpA3J467ql8dprJ7e2a1pwPMwEKpF1OXlLg/exec';
 
 let isTransitioning = false;
 
