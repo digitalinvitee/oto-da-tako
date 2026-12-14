@@ -358,7 +358,7 @@ a{
   overflow: hidden;
 
   /* BACKGROUND IMAGE */
-  background-image: url("assets/paper.png");
+  background-image: url("assets/paper.webp");
   background-size: cover;
   background-position: top center;
   background-repeat: no-repeat;
@@ -2288,7 +2288,7 @@ a{
 
 /* =========================================================
    28. RSVP PAPER MODAL — CUSTOM IMAGE CARD
-   Background image element: assets/rsvp2.png
+   Background image element: assets/rsvp2.webp
 ========================================================= */
 
 #rsvpModal{

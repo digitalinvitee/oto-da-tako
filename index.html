@@ -16,6 +16,10 @@
   <title>
   ოთო  &amp; თაკო &mdash; საქორწილო მოსაწვევი
   </title>
+  <link href="assets/envelope-closed.webp" rel="preload" as="image" fetchpriority="high"/>
+  <link href="assets/paper.webp" rel="preload" as="image"/>
+  <link href="assets/butterfly.webp" rel="preload" as="image"/>
+  <link href="assets/savedate.webp" rel="preload" as="image"/>
   <link href="style.css" rel="stylesheet"/>
  </head>
  <body class="locked">
@@ -25,16 +29,16 @@
   <section aria-label="საქორწილო მოსაწვევის გახსნა" class="opening" id="opening">
    <div class="opening-stage">
     <!-- LEFT BUTTERFLY -->
-    <img alt="" aria-hidden="true" class="intro-butterfly intro-butterfly-left" src="assets/butterfly.png"/>
+    <img alt="" aria-hidden="true" class="intro-butterfly intro-butterfly-left" src="assets/butterfly.webp"/>
     <!-- CLOSED ENVELOPE -->
     <button aria-label="მოსაწვევის გახსნა" class="opening-envelope" id="openInvitation" type="button">
-     <img alt="დახურული საქორწილო კონვერტი" src="assets/envelope-closed.png"/>
+     <img alt="დახურული საქორწილო კონვერტი" src="assets/envelope-closed.webp"/>
     </button>
     <p class="opening-hint">
      დააჭირეთ კონვერტს გასახსნელად
     </p>
     <!-- RIGHT BUTTERFLY -->
-    <img alt="" aria-hidden="true" class="intro-butterfly intro-butterfly-right" src="assets/butterfly.png"/>
+    <img alt="" aria-hidden="true" class="intro-butterfly intro-butterfly-right" src="assets/butterfly.webp"/>
    </div>
    <!-- opening-stage -->
    <!-- INVITÉ FOOTER -->
@@ -57,13 +61,13 @@
            SAVE THE DATE
       ================================================== -->
     <figure class="opened-invite-wrap reveal">
-     <img alt="დაიმახსოვრეთ თარიღი &mdash; 29 აგვისტო 2026" class="opened-invite" src="assets/savedate.png"/>
+     <img alt="დაიმახსოვრეთ თარიღი &mdash; 29 აგვისტო 2026" class="opened-invite" src="assets/savedate.webp"/>
     </figure>
     <!-- =================================================
      DETAILS
 ================================================== -->
     <article aria-label="ქორწილის დეტალების ნახვა" class="details-wrap reveal" id="detailsButton" role="button" tabindex="0">
-     <img alt="" aria-hidden="true" src="assets/details.png"/>
+     <img alt="" aria-hidden="true" src="assets/details.webp"/>
      <div class="details-copy">
       <span class="details-title">
        ქორწილის პროგრამა
@@ -77,7 +81,7 @@
      LACE INVITATION
 ================================================== -->
     <article aria-label="საქორწილო მოსაწვევი" class="lace-wrap reveal">
-     <img alt="" aria-hidden="true" class="lace-frame" src="assets/lace.png"/>
+     <img alt="" aria-hidden="true" class="lace-frame" src="assets/lace.webp"/>
      <div class="lace-copy">
       <!-- INTRO -->
       <small class="lace-intro">
@@ -98,7 +102,7 @@
     <!-- =================================================
            FLORAL BRIDGE
       ================================================== -->
-    <img alt="" aria-hidden="true" class="flower-bridge reveal" src="assets/flowers.png"/>
+    <img alt="" aria-hidden="true" class="flower-bridge reveal" src="assets/flowers.webp"/>
     <!-- =================================================
      PHOTO COLLAGE
 ================================================== -->
@@ -106,34 +110,34 @@
      <!-- MAIN POLAROID -->
      <figure class="polaroid big-polaroid reveal">
       <!-- REAL PHOTO -->
-      <img alt="თაკო და ოთო" class="polaroid-photo" src="assets/photo1 (1).jpeg"/>
+      <img alt="თაკო და ოთო" class="polaroid-photo" src="assets/photo1-1.webp"/>
       <!-- POLAROID PNG FRAME -->
-      <img alt="" aria-hidden="true" class="polaroid-frame" src="assets/polaroid1.png"/>
+      <img alt="" aria-hidden="true" class="polaroid-frame" src="assets/polaroid1.webp"/>
      </figure>
      <!-- SMALL POLAROID -->
      <figure class="polaroid small-polaroid reveal">
       <!-- REAL PHOTO -->
-      <img alt="თაკო და ოთო" class="polaroid-photo" src="assets/photo1 (2).jpeg"/>
+      <img alt="თაკო და ოთო" class="polaroid-photo" src="assets/photo1-2.webp"/>
       <!-- POLAROID PNG FRAME -->
-      <img alt="" aria-hidden="true" class="polaroid-frame" src="assets/polaroid2.png"/>
+      <img alt="" aria-hidden="true" class="polaroid-frame" src="assets/polaroid2.webp"/>
      </figure>
      <!-- WAX SEAL -->
-     <img alt="" aria-hidden="true" class="wax reveal" src="assets/wax.png"/>
+     <img alt="" aria-hidden="true" class="wax reveal" src="assets/wax.webp"/>
     </section>
     <!-- =================================================
      MUSIC / GRAMOPHONE
 ================================================== -->
     <button aria-label="მუსიკის ჩართვა" class="music-control reveal" id="musicButton" type="button">
-     <img alt="" aria-hidden="true" src="assets/gramaphone.png"/>
+     <img alt="" aria-hidden="true" src="assets/gramaphone.webp"/>
     </button>
-    <audio id="weddingMusic" loop="" preload="auto">
+    <audio id="weddingMusic" loop="" preload="metadata">
      <source src="assets/music.mp3" type="audio/mpeg"/>
     </audio>
     <!-- =================================================
      RSVP
 ================================================== -->
     <section aria-label="სტუმრის ანკეტის შევსება" class="rsvp-cluster reveal" id="rsvpButton" role="button" tabindex="0">
-     <img alt="" aria-hidden="true" class="green-tag" src="assets/rsvp.png"/>
+     <img alt="" aria-hidden="true" class="green-tag" src="assets/rsvp.webp"/>
      <!-- TEXT INSIDE RSVP CARD -->
      <div class="rsvp-card-copy">
       <h3>
@@ -160,7 +164,7 @@
   <div aria-hidden="true" class="modal-overlay" id="detailsModal">
    <section aria-labelledby="detailsModalTitle" aria-modal="true" class="details-paper-modal" role="dialog">
     <!-- PAPER PNG -->
-    <img alt="" aria-hidden="true" class="details-paper-image" src="assets/detailscard.png"/>
+    <img alt="" aria-hidden="true" class="details-paper-image" src="assets/detailscard.webp"/>
     <!-- CLOSE -->
     <button aria-label="დახურვა" class="modal-close details-close" data-close="detailsModal" type="button">
      &times;
@@ -249,7 +253,7 @@
     <!-- =============================================
          RSVP PAPER BACKGROUND
     ============================================== -->
-    <img alt="" aria-hidden="true" class="rsvp-paper-image" src="assets/rsvp2.png"/>
+    <img alt="" aria-hidden="true" class="rsvp-paper-image" src="assets/rsvp2.webp"/>
     <!-- =============================================
          CLOSE BUTTON
     ============================================== -->

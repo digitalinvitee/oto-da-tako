@@ -62,25 +62,25 @@ async function openInvite() {
 
   isTransitioning = true;
 
-  /* START MUSIC */
+  /* START MUSIC: never wait for it. The invitation shows at once and the song joins in */
 
   if (weddingMusic) {
-    try {
-      weddingMusic.volume = 0.65;
-
-      await weddingMusic.play();
-
-      setMusicButtonState(true);
-
-    } catch (error) {
-      console.log(
-        'Music playback was blocked:',
-        error
-      );
-
+    weddingMusic.volume = 0.65;
+    setMusicButtonState(true);
+    weddingMusic.play().catch((error) => {
+      console.log('Music playback was blocked:', error);
       setMusicButtonState(false);
-    }
+    });
   }
+
+  /* SHOW THE FIRST SCREEN WHOLE: the save-the-date card, details and lace, up to 1 s */
+
+  const firstScreen = [...(invitation?.querySelectorAll('.collage img') || [])]
+    .filter((img) => /savedate|details|lace/.test(img.getAttribute('src')));
+  await Promise.race([
+    Promise.all(firstScreen.map((img) => img.decode().catch(() => {}))),
+    new Promise((resolve) => setTimeout(resolve, 1000))
+  ]);
 
   /* SHOW INVITATION */
 
